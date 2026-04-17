@@ -29,8 +29,8 @@ Criar uma aplicação web utilizando **JavaScript puro (Vanilla JS)** para consu
 
 ## 🔗 Acesse o Projeto
 
-- 💻 GitHub: [COLE AQUI O LINK]
-- 🌐 GitHub Pages: [COLE AQUI O LINK]
+- 💻 GitHub: https://github.com/Lucas481516/trabalhoReM.git
+- 🌐 GitHub Pages: https://lucas481516.github.io/trabalhoReM/
 
 ---
 
